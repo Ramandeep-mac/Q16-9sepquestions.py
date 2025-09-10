@@ -1,0 +1,7 @@
+Python 3.13.7 (v3.13.7:bcee1c32211, Aug 14 2025, 19:10:51) [Clang 16.0.0 (clang-1600.0.26.6)] on darwin
+Enter "help" below or click "Help" above for more information.
+>>> #Q16 to find largest of three numbers using nested if-else. 
+... # a=int(input("Enter Number :"))
+... # if a>10 and a<50 :
+... #     print(a,"lies between 10 and 50")
+... # else :
